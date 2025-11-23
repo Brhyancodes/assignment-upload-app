@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Upload</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="background">
+        <div class="shape"></div>
+        <div class="shape"></div>
+        <div class="shape"></div>
+    </div>
+
+    <div class="container">
+        <!-- Hero Section with Glassmorphism -->
+        <div class="hero-section">
+            <div class="glass-card">
+                <div class="slider-container">
+                    <div class="slide active">
+                        <div class="slide-icon">📚</div>
+                        <h2>Submit Assignments</h2>
+                        <p>Upload your work securely and efficiently</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-icon">🔒</div>
+                        <h2>Secure Storage</h2>
+                        <p>Your files are encrypted and safely stored</p>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-icon">⚡</div>
+                        <h2>Instant Processing</h2>
+                        <p>Fast uploads with real-time confirmation</p>
+                    </div>
+                </div>
+                <div class="slider-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Upload Form -->
+        <div class="form-section">
+            <div class="form-card">
+                <h1 class="form-title">Upload Assignment</h1>
+
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input type="text" id="studentName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="assignmentId">Assignment ID (Date of Submission)</label>
+                    <input type="date" id="assignmentId" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="admissionNumber">Admission Number</label>
+                    <input type="text" id="admissionNumber" placeholder="Enter your admission number" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="imageInput">Assignment Image</label>
+                    <div class="file-input-wrapper">
+                        <label for="imageInput" class="file-input-button" id="fileButton">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z">
+                                </path>
+                                <circle cx="12" cy="13" r="4"></circle>
+                            </svg>
+                            <span id="fileButtonText">Capture or Choose Image</span>
+                        </label>
+                        <input type="file" id="imageInput" accept="image/*" capture="environment"
+                            style="display: none;">
+                    </div>
+
+                    <div class="preview-container" id="previewContainer" style="display: none;">
+                        <img id="imagePreview" alt="Preview">
+                        <button class="remove-image" id="removeImage">×</button>
+                    </div>
+                </div>
+
+                <button class="submit-btn" id="submitBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    Upload Assignment
+                </button>
+
+                <div class="message" id="message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
